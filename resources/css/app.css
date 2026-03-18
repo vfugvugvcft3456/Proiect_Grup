@@ -1,0 +1,104 @@
+/* DESIGN PARAMETERS - FULLY ROUNDED */
+:root {
+    --bg-dark: #0a0f18;
+    --bg-card: #161d2b;
+    --accent: #10b981;
+    --text-white: #ffffff;
+    --text-gray: #94a3b8;
+    --border: #2d3748;
+    --radius-pill: 50px; /* Pentru butoane și input-uri */
+    --radius-large: 24px; /* Pentru carduri și tabele */
+}
+
+body {
+    background-color: var(--bg-dark) !important;
+    color: var(--text-white) !important;
+    font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--bg-card) !important;
+    border-bottom: 1px solid var(--border);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: var(--accent) !important;
+    font-weight: 800;
+}
+
+/* ELEMENTE ROTUNJITE (FĂRĂ COLȚURI) */
+.modern-card, .table-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.form-select, .form-control, .btn, .btn-action, .page-link {
+    border-radius: var(--radius-pill) !important; 
+}
+
+/* BUTONUL APLICĂ (Vizibilitate permanentă) */
+.btn-outline-light {
+    color: var(--text-white) !important;
+    border: 1px solid var(--border) !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.btn-outline-light:hover {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: white !important;
+}
+
+/* TABEL */
+.table { color: var(--text-white) !important; }
+
+.table thead th {
+    color: var(--accent) !important;
+    border-bottom: 2px solid var(--border) !important;
+    padding: 15px !important;
+}
+
+.table tbody td {
+    border-bottom: 1px solid var(--border) !important;
+    padding: 20px 15px !important;
+}
+
+/* BADGE STATUS */
+.badge-status {
+    padding: 6px 16px;
+    border-radius: var(--radius-pill);
+    font-weight: 700;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+/* PAGINARE (Săgeți distanțate) */
+.pagination {
+    gap: 12px; /* Spațiu între numere și săgeți */
+}
+
+.pagination .page-link {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    color: white !important;
+    padding: 10px 18px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+}
+
+/* Ajustare săgeți uriașe dacă apar de la Tailwind */
+.pagination svg {
+    width: 20px !important;
+    height: 20px !important;
+}
